@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:allium" },
+    { "item": "minecraft:lilac" },
+    { "item": "minecraft:spider_eye" }
+  ],
+  "result": {
+    "item": "volchonok:wolfsbane",
+    "count": 2
+  }
+}
